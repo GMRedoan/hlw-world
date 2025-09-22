@@ -14,7 +14,7 @@ const Countries = ({countryRes}) => {
     return (
         <div>
             <h2>Total Countries: {countries.length} </h2>
-            <h3>Total country visited: {visitedCountries.length}</h3>
+            <h3>Total Country visited: {visitedCountries.length}</h3>
             <ol>
                 {
                     visitedCountries.map(country => <li>{country.name.common}</li>) 
